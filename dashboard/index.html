@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen · token launch radar</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="dot" aria-hidden="true"></span><b>Lumen</b><span class="sub">token launch radar</span></div>
+  <nav class="tabs" role="tablist" aria-label="Views">
+    <button role="tab" data-tab="board">Board</button>
+    <button role="tab" data-tab="model">Value model</button>
+    <button role="tab" data-tab="traded">Already trading</button>
+    <button role="tab" data-tab="aside">Set aside</button>
+  </nav>
+  <div class="asof" id="asof"></div>
+</header>
+<main>
+  <section class="kpis" id="kpis" aria-label="Summary"></section>
+  <section id="view-board" class="view">
+    <div class="filters" role="search">
+      <label class="f-q"><span>Search</span><input id="q" type="search" placeholder="Name, category or chain" autocomplete="off"></label>
+      <div class="f-grp"><span>Set</span><div class="seg" id="cls"></div></div>
+      <div class="f-grp"><span>Family</span><div class="chips" id="fam"></div></div>
+      <label><span>Token clock</span><select id="win"></select></label>
+      <label><span>Chain</span><select id="chain"></select></label>
+      <label><span>Min TVL</span><select id="tvl"></select></label>
+    </div>
+    <div class="board-head"><p id="count"></p><p class="hint">Click a column to sort · click a row for its model and farm plan</p></div>
+    <div class="tablewrap"><table class="board" id="board"><thead></thead><tbody></tbody></table></div>
+  </section>
+  <section id="view-model" class="view"></section>
+  <section id="view-traded" class="view"></section>
+  <section id="view-aside" class="view"></section>
+</main>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="d-name" role="dialog"></aside>
+<footer class="foot">Implied value is this radar's own claim from DefiLlama's sealed snapshot, not a price and not make.fun's. A protocol here records no token; that is not proof it has none.</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
